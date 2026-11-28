@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0px;  
+}
+
+nav{
+    height: 15vh;
+    width: auto;
+    background-color: antiquewhite;
+}
+#left-nav{
+     width: 30%;
+     float: left;
+}
+#left-nav img{
+     width: 10%;
+
+}
