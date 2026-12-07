@@ -1,0 +1,30 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#navbar{
+float: left;
+background-color: antiquewhite;
+width: 10%;
+height: 100vh;
+}
+
+#content{
+    float:right;
+    background-color: aqua;
+    width: 90%;
+    height: 100vh;
+}
+
+iframe{
+    height: 100%;
+    width: 100vh;
+}
+
+#navbar ul li a{
+    text-decoration: none;
+    
+}
+#navbar ul li {
+padding: 10px;
+}
